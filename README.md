@@ -2,6 +2,8 @@
 
 [![WebhookGuard x402](https://webhookguard.psyverse.fun/badge.svg?scenario=webhook_stripe_unverified)](https://webhookguard.psyverse.fun/report?scenario=webhook_stripe_unverified)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/webhookguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/webhookguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-webhookguard-x402-de3fb37c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-webhookguard-x402-de3fb37c)
+
 
 Deterministic sub-5ms **Webhook & Payment Callback Security Firewall** via **x402 ($0.002–$0.003 Base USDC)**, **Streamable HTTP MCP**, and **zero-network CLI**.
 
