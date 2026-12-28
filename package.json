@@ -1,0 +1,35 @@
+{
+  "name": "webhookguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms Webhook & Payment Callback Security Firewall catching forged Stripe/GitHub/Clerk signatures, timing attacks, raw-body loss, replay double-credits & outbound SSRF via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "webhookguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "webhook-security",
+    "stripe-webhook",
+    "hmac-verification",
+    "timing-safe-equal",
+    "replay-protection",
+    "idempotency",
+    "ssrf-protection",
+    "svix",
+    "github-webhooks",
+    "ai-agent-tools",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
